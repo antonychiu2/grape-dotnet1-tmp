@@ -1,0 +1,21 @@
+[
+  {"name":"Newtonsoft.Json","version":"13.0.1","purl":"pkg:nuget/Newtonsoft.Json@13.0.1","description":"Popular high-performance JSON framework for .NET","homepage":"https://www.newtonsoft.com/json"},
+  {"name":"Serilog.AspNetCore","version":"7.0.0","purl":"pkg:nuget/Serilog.AspNetCore@7.0.0","description":"Serilog integration for ASP.NET Core","homepage":"https://serilog.net/"},
+  {"name":"FluentValidation","version":"11.8.0","purl":"pkg:nuget/FluentValidation@11.8.0","description":"A validation library for .NET that uses a fluent interface","homepage":"https://docs.fluentvalidation.net/"},
+  {"name":"Swashbuckle.AspNetCore","version":"6.5.0","purl":"pkg:nuget/Swashbuckle.AspNetCore@6.5.0","description":"Swagger tools for documenting APIs built on ASP.NET Core","homepage":"https://github.com/domaindrivendev/Swashbuckle.AspNetCore"},
+  {"name":"Markdig","version":"0.34.0","purl":"pkg:nuget/Markdig@0.34.0","description":"A fast, powerful, CommonMark compliant Markdown processor for .NET","homepage":"https://github.com/xoofx/markdig"},
+  {"name":"System.Text.Json","version":"8.0.5","purl":"pkg:nuget/System.Text.Json@8.0.5","description":"High-performance JSON serialization for .NET","homepage":"https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/overview"},
+  {"name":"Microsoft.Extensions.Caching.Memory","version":"8.0.1","purl":"pkg:nuget/Microsoft.Extensions.Caching.Memory@8.0.1","description":"In-memory cache implementation of Microsoft.Extensions.Caching.Memory.IMemoryCache","homepage":"https://learn.microsoft.com/en-us/aspnet/core/performance/caching/memory"},
+  {"name":"Polly","version":"8.3.1","purl":"pkg:nuget/Polly@8.3.1","description":"Resilience and transient-fault-handling library for .NET","homepage":"https://github.com/App-vNext/Polly"},
+  {"name":"HtmlAgilityPack","version":"1.11.61","purl":"pkg:nuget/HtmlAgilityPack@1.11.61","description":"Agile HTML parser that builds a read/write DOM supporting LINQ","homepage":"https://html-agility-pack.net/"},
+  {"name":"AutoMapper","version":"13.0.1","purl":"pkg:nuget/AutoMapper@13.0.1","description":"A convention-based object-object mapper for .NET","homepage":"https://automapper.org/"},
+  {"name":"CsvHelper","version":"31.0.2","purl":"pkg:nuget/CsvHelper@31.0.2","description":"A library for reading and writing CSV files","homepage":"https://joshclose.github.io/CsvHelper/"},
+  {"name":"Dapper","version":"2.1.35","purl":"pkg:nuget/Dapper@2.1.35","description":"A simple object mapper for .NET","homepage":"https://github.com/DapperLib/Dapper"},
+  {"name":"StackExchange.Redis","version":"2.7.33","purl":"pkg:nuget/StackExchange.Redis@2.7.33","description":"High performance Redis client for .NET","homepage":"https://stackexchange.github.io/StackExchange.Redis/"},
+  {"name":"MediatR","version":"12.2.0","purl":"pkg:nuget/MediatR@12.2.0","description":"Simple mediator implementation in .NET for in-process messaging","homepage":"https://github.com/jbogard/MediatR"},
+  {"name":"Humanizer","version":"2.14.1","purl":"pkg:nuget/Humanizer@2.14.1","description":"Manipulate and display strings, enums, dates, times, numbers and quantities","homepage":"https://github.com/Humanizr/Humanizer"},
+  {"name":"NodaTime","version":"3.1.11","purl":"pkg:nuget/NodaTime@3.1.11","description":"A better date and time API for .NET","homepage":"https://nodatime.org/"},
+  {"name":"AngleSharp","version":"1.1.2","purl":"pkg:nuget/AngleSharp@1.1.2","description":"A .NET library for parsing and manipulating HTML and CSS","homepage":"https://anglesharp.github.io/"},
+  {"name":"RestSharp","version":"111.3.0","purl":"pkg:nuget/RestSharp@111.3.0","description":"Simple REST and HTTP API client for .NET","homepage":"https://restsharp.dev/"},
+  {"name":"MailKit","version":"4.5.0","purl":"pkg:nuget/MailKit@4.5.0","description":"Cross-platform mail client library for .NET","homepage":"https://github.com/jstedfast/MailKit"}
+]

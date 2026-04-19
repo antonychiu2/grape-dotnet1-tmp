@@ -1,0 +1,23 @@
+/* grape-dotnet1 app styles — supplements nexus-one-theme.css */
+
+.hero {
+  text-align: center;
+  padding: var(--space-6, 3rem) var(--space-4, 1.5rem);
+}
+
+.hero__title {
+  font-size: var(--font-size-2xl, 2rem);
+  font-weight: 700;
+  margin: 0 0 var(--space-2, 0.5rem);
+}
+
+.hero__subtitle {
+  color: var(--color-text-secondary, #6b7280);
+  margin: 0 0 var(--space-4, 1.5rem);
+}
+
+.dep-count {
+  color: var(--color-text-secondary, #6b7280);
+  font-size: var(--font-size-sm, 0.875rem);
+  margin-top: var(--space-3, 1rem);
+}

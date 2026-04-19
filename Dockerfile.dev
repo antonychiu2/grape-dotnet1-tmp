@@ -1,0 +1,9 @@
+FROM mcr.microsoft.com/dotnet/sdk:8.0-alpine
+WORKDIR /app
+RUN apk add --no-cache bash
+COPY GrapeDotnet1.csproj .
+RUN dotnet restore
+COPY . .
+EXPOSE 8088
+ENV ASPNETCORE_URLS=http://+:8088
+CMD ["dotnet", "watch", "run"]

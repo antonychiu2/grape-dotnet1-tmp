@@ -1,0 +1,17 @@
+services:
+  app:
+    container_name: grape-dotnet1
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./Controllers:/app/Controllers
+      - ./Models:/app/Models
+      - ./Services:/app/Services
+      - ./Views:/app/Views
+      - ./wwwroot:/app/wwwroot
+      - ./Program.cs:/app/Program.cs
+      - ./dep-registry.json:/app/dep-registry.json
+    restart: unless-stopped

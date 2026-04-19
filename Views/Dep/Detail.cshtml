@@ -1,0 +1,42 @@
+@{
+    var dep = (Dependency)ViewBag.Dep;
+    var sonatypeUrl = (string)ViewBag.SonatypeUrl;
+}
+
+<div class="no-detail">
+  <div class="no-detail__header">
+    <div class="no-detail__name">@dep.Name</div>
+    <div class="no-detail__version">@dep.Version</div>
+  </div>
+
+  <div class="no-detail__meta">
+    <div class="no-detail__row">
+      <span class="no-detail__label">Version</span>
+      <span class="no-detail__value"><code class="no-code">@dep.Version</code></span>
+    </div>
+    <div class="no-detail__row">
+      <span class="no-detail__label">PURL</span>
+      <span class="no-detail__value"><code class="no-code">@dep.Purl</code></span>
+    </div>
+    <div class="no-detail__row">
+      <span class="no-detail__label">Description</span>
+      <span class="no-detail__value">@dep.Description</span>
+    </div>
+    @if (!string.IsNullOrEmpty(dep.Homepage))
+    {
+      <div class="no-detail__row">
+        <span class="no-detail__label">Homepage</span>
+        <span class="no-detail__value">
+          <a href="@dep.Homepage" target="_blank" rel="noopener">@dep.Homepage</a>
+        </span>
+      </div>
+    }
+  </div>
+
+  <div style="margin-top: var(--space-5); display: flex; gap: var(--space-3);">
+    <a href="@sonatypeUrl" target="_blank" rel="noopener" class="no-btn no-btn--primary">
+      Research on Sonatype OSS Index ↗
+    </a>
+    <a href="/" class="no-btn">← Back to all dependencies</a>
+  </div>
+</div>

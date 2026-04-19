@@ -1,0 +1,9 @@
+{
+  "name": "grape-dotnet1",
+  "ecosystem": "dotnet",
+  "framework": "aspnetcore-mvc",
+  "frameworkVersion": "8.0",
+  "dotnetVersion": "8",
+  "localPort": 8088,
+  "iqApplicationId": "grape-dotnet1"
+}

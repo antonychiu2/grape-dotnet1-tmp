@@ -1,0 +1,29 @@
+@{
+    var deps = (List<Dependency>)ViewBag.Deps;
+    var depsJson = (string)ViewBag.DepsJson;
+}
+
+<div class="hero">
+  <h1 class="hero__title">@ViewBag.AppName</h1>
+  <p class="hero__subtitle">Dependency Explorer — <span>@ViewBag.Ecosystem</span> / <span>@ViewBag.Framework</span></p>
+
+  <no-dep-search data-deps="@depsJson">
+    <div class="no-search">
+      <input type="text" class="no-search__input" placeholder="Search dependencies by name or version..." autocomplete="off">
+      <div class="no-search__results" style="display:none;"></div>
+    </div>
+  </no-dep-search>
+
+  <p class="dep-count">Tracking @deps.Count direct dependencies</p>
+</div>
+
+<div class="no-dep-grid">
+  @foreach (var dep in deps)
+  {
+    <a href="/dep/@dep.Name/@dep.Version" class="no-dep-card">
+      <div class="no-dep-card__name">@dep.Name</div>
+      <div class="no-dep-card__version">@dep.Version</div>
+      <div class="no-dep-card__desc">@dep.Description</div>
+    </a>
+  }
+</div>
